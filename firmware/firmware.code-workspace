@@ -1,0 +1,27 @@
+{
+	"folders": [
+    {
+      "path": "dual-button-doorbell"
+    },
+    {
+      "path": ".."
+    },
+    {
+      "path": "../../../../privat/dockerserver"
+    }
+  ],
+  "settings": {
+    "files.associations": {
+      "*.embeddedhtml": "html",
+      "*.blade.php": "html",
+      "*.tpl": "html",
+      "i2s_std.h": "c",
+      "sdmmc_host.h": "c",
+      "sdmmc_cmd.h": "c",
+      "__locale": "cpp",
+      "string": "cpp",
+      "system_error": "cpp",
+      "*.tcc": "cpp"
+    }
+  }
+}
